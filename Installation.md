@@ -1,1 +1,2 @@
-test
+Clone repository
+https://github.com/IvanSostarko/laravel-5-2-cook-book/
