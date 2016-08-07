@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 * [Composer](https://getcomposer.org/)
 * [Laravel 5.2](https://github.com/laravel/laravel/)
 * [Redis](https://github.com/antirez/redis)
@@ -34,7 +34,6 @@ php artisan db:seed
 ```sh
 php artisan app:name YourAppName
 ```
-
 ## Setting App URL
 Edit line in .env file
 ```sh
@@ -44,8 +43,8 @@ APP_URL=
 Edit lines in .env file
 ```sh
 REDIS_HOST=127.0.0.1
-REDIS_PASSWORD=null
-REDIS_PORT=6379
+REDIS_PASSWORD=
+REDIS_PORT=
 ```
 ## Setting App URL
 Edit lines in .env file
@@ -58,7 +57,6 @@ MAIL_PORT=
 MAIL_USERNAME=
 MAIL_PASSWORD=
 MAIL_ENCRYPTION=null
-SWIFT_MAIL_LOG=true
 ```
 ## App Key
 This is APP_KEY variable in .env file. You can generate one via
@@ -69,12 +67,9 @@ php artisan key:generate
 ```sh
 composer install
 ```
-
 ## Setting file permissions
 Most folders should be normal "755" and files, "644"
-
 Laravel requires some folders to be writable for the web server user. 
-
 ```sh
 sudo chgrp -R www-data storage bootstrap/cache
 sudo chmod -R ug+rwx storage bootstrap/cache
