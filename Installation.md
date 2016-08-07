@@ -11,6 +11,9 @@ git clone https://github.com/IvanSostarko/laravel-5-2-cook-book/
 
 ## Environment file
 Rename .env.example to .env and copy source
+```sh
+cp .env.example .env
+```
 
 ## Edit MySQL config
 Create database and edit .env
