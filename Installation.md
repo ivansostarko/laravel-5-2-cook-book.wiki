@@ -47,26 +47,19 @@ REDIS_HOST=127.0.0.1
 REDIS_PASSWORD=null
 REDIS_PORT=6379
 ```
-
 ## Setting App URL
 Edit lines in .env file
 ```sh
 MAIL_ADDRESS=
 MAIL_FROM=""
-
 MAIL_DRIVER=smtp
 MAIL_HOST=
 MAIL_PORT=
 MAIL_USERNAME=
 MAIL_PASSWORD=
 MAIL_ENCRYPTION=null
-
 SWIFT_MAIL_LOG=true
 ```
-
-
-
-
 ## App Key
 This is APP_KEY variable in .env file. You can generate one via
 ```sh
