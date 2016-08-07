@@ -21,3 +21,5 @@ In api routes add comments
 */
 Route::get('homepage', 'Api\HomeController@getCategories')->name('api.home');
 ```
+### API documentation viewer
+Open apidocs/login in your URL
