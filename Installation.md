@@ -10,7 +10,7 @@ git clone https://github.com/IvanSostarko/laravel-5-2-cook-book/
 ```
 
 ## Environment file
-Rename .env.example to .env and copy source.
+Rename .env.example to .env and copy source
 
 ## Edit MySQL config
 Create database and edit .env
@@ -24,8 +24,24 @@ DB_PASSWORD=
 ```
 ## Running Migrations
 ```sh
-composer install
+php artisan migrate
 ```
+## Running Seeders
+```sh
+php artisan db:seed
+```
+## Setting App name
+```sh
+php artisan app:name YourAppName
+```
+## App Key
+This is APP_KEY variable in .env file. You can generate one via
+```sh
+php artisan key:generate
+```
+
+
+
 
 ## Run composer
 ```sh
