@@ -1,1 +1,1 @@
-test
+Go to http://myapp/logs
