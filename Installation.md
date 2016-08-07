@@ -65,11 +65,18 @@ This is APP_KEY variable in .env file. You can generate one via
 ```sh
 php artisan key:generate
 ```
-
-
-
-
 ## Run composer
 ```sh
 composer install
 ```
+
+## Setting file permissions
+Most folders should be normal "755" and files, "644"
+
+Laravel requires some folders to be writable for the web server user. 
+
+```sh
+sudo chgrp -R www-data storage bootstrap/cache
+sudo chmod -R ug+rwx storage bootstrap/cache
+```
+
