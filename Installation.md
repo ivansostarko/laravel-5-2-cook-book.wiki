@@ -70,4 +70,7 @@ Laravel requires some folders to be writable for the web server user.
 sudo chgrp -R www-data storage bootstrap/cache
 sudo chmod -R ug+rwx storage bootstrap/cache
 ```
-
+## Install npm packages
+```sh
+sudo npm install
+```
