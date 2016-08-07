@@ -30,10 +30,6 @@ php artisan migrate
 ```sh
 php artisan db:seed
 ```
-## Setting App Name
-```sh
-php artisan app:name YourAppName
-```
 ## Setting App URL
 Edit line in .env file
 ```sh
