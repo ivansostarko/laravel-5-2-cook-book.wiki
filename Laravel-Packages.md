@@ -1,4 +1,20 @@
-This is a list of well-documented, tested packages that are used in this projects.
+### This is a list of well-documented, tested packages that are used in this projects.
 
 * [artesaos/seotools](https://github.com/artesaos/seotools)
 * [barryvdh/laravel-cors](https://github.com/barryvdh/laravel-cors)
+* [barryvdh/laravel-debugbar](https://github.com/barryvdh/laravel-debugbar)
+* [classpreloader/classpreloader](https://github.com/ClassPreloader/ClassPreloader)
+* [nesbot/carbon](https://github.com/briannesbitt/Carbon)
+* [sofa/eloquence](https://github.com/jarektkaczyk/eloquence)
+* [watson/sitemap](https://github.com/dwightwatson/sitemap)
+* [roumen/feed](https://github.com/RoumenDamianoff/laravel-feed)
+* [rean/laravel-user-verification](https://github.com/jrean/laravel-user-verification)
+* [spatie/activitylog](https://github.com/spatie/activitylog)
+* [kim/activity](https://github.com/thomastkim/laravel-online-users)
+* [oprudkyi/laravel-mail-logger](https://github.com/oprudkyi/laravel-mail-logger)
+* [labkod/laravel-config](https://github.com/labkod/laravel-config)
+* [tymon/jwt-auth](https://github.com/tymondesigns/jwt-auth)
+* [paplauskas/apidocs](https://github.com/TadasPaplauskas/apidocs.git)
+* [marcin-orlowski/laravel-api-response-builder](https://github.com/MarcinOrlowski/laravel-api-response-builder)
+* [predis/predis](https://github.com/nrk/predis)
+* [rap2hpoutre/laravel-log-viewer](https://github.com/rap2hpoutre/laravel-log-viewer)
