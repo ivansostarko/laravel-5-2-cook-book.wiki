@@ -45,7 +45,7 @@ REDIS_HOST=127.0.0.1
 REDIS_PASSWORD=
 REDIS_PORT=
 ```
-## Setting App URL
+## Setting Mail settings
 Edit lines in .env file
 ```sh
 MAIL_ADDRESS=
@@ -76,4 +76,21 @@ sudo chmod -R ug+rwx storage bootstrap/cache
 ## Install npm packages
 ```sh
 sudo npm install
+```
+## Setting Apache config file
+Now add the following content to the file and close it after saving.
+```sh
+<VirtualHost *:80>
+    ServerName localhost
+
+    ServerAdmin webmaster@localhost
+    DocumentRoot /var/www/html/project/public
+
+    <Directory /var/www/html/project>
+        AllowOverride All
+    </Directory>
+
+    ErrorLog ${APACHE_LOG_DIR}/error.log
+    CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
 ```
