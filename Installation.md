@@ -81,16 +81,16 @@ sudo npm install
 Now add the following content to the file and close it after saving.
 ```sh
 <VirtualHost *:80>
-    ServerName localhost
-
-    ServerAdmin webmaster@localhost
-    DocumentRoot /var/www/html/project/public
-
+---------------------------
     <Directory /var/www/html/project>
         AllowOverride All
     </Directory>
-
-    ErrorLog ${APACHE_LOG_DIR}/error.log
-    CustomLog ${APACHE_LOG_DIR}/access.log combined
+---------------------------
 </VirtualHost>
 ```
+Make sure that apache mod rewrite is enabled and restart apache 
+```sh
+sudo a2enmod rewrite
+sudo service apache2 restart
+```
+
