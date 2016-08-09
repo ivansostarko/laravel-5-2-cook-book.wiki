@@ -88,9 +88,12 @@ Now add the following content to the file and close it after saving.
 ---------------------------
 </VirtualHost>
 ```
-Make sure that apache mod rewrite is enabled and restart apache 
+Make sure that apache mod_rewrite is enabled.
 ```sh
 sudo a2enmod rewrite
+```
+Restart apache service
+```sh
 sudo service apache2 restart
 ```
 
