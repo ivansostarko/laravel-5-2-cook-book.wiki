@@ -18,3 +18,4 @@
 * [marcin-orlowski/laravel-api-response-builder](https://github.com/MarcinOrlowski/laravel-api-response-builder)
 * [predis/predis](https://github.com/nrk/predis)
 * [rap2hpoutre/laravel-log-viewer](https://github.com/rap2hpoutre/laravel-log-viewer)
+* [oriceon/toastr-5-laravel](https://github.com/oriceon/toastr-5-laravel)
